@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "COT-Reasoning"
+version = "0.1.0"
+description = "COT-Reasoning — causal localisation of chain-of-thought commitment points via residual-stream activation patching"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scipy>=1.13",
+    "scikit-learn>=1.5",
+    "torch>=2.4",
+    "transformers>=4.45",
+    "accelerate>=1.0",
+    "datasets>=2.20",
+    "bitsandbytes>=0.45",
+    "nnsight>=0.4",
+    "omegaconf>=2.3",
+    "pyyaml>=6.0",
+    "dtaidistance>=2.3",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "pytest>=8.0",
+]
+
+[project.scripts]
+cot-reasoning = "cot_reasoning.cli:main"
+
+[tool.setuptools]
+packages = ["cot_reasoning"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

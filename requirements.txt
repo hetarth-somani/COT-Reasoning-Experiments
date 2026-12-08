@@ -1,0 +1,36 @@
+# COT-Reasoning — dependency manifest.
+#
+# NOTE: install PyTorch with the correct CUDA build for the target machine first
+# (https://pytorch.org/get-started/locally/). The pins below are lower bounds so
+# the environment resolves on both a T4 (smoke test) and an A100/H100 supercomputer.
+# After the first successful environment build, freeze exact versions:
+#     pip freeze > requirements.lock
+# and record that lock file alongside every result config snapshot.
+
+# Core numerics
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+
+# Deep learning / models
+torch>=2.4
+transformers>=4.45
+accelerate>=1.0
+datasets>=2.20
+bitsandbytes>=0.45
+nnsight>=0.4
+
+# Config / IO
+omegaconf>=2.3
+pyyaml>=6.0
+
+# Alignment
+dtaidistance>=2.3
+
+# Plots
+matplotlib>=3.9
+seaborn>=0.13
+
+# Tests
+pytest>=8.0

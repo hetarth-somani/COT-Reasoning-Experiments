@@ -1,0 +1,13 @@
+# Generated experiment artifacts (never commit)
+data/
+.venv/
+venv/
+.deps/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
